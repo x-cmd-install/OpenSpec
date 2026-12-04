@@ -14,15 +14,15 @@ x install OpenSpec
 
 ## Code insight
 
-Total: **132,621** lines of code across **548** files in the top 5 languages.
+Total: **132,978** lines of code across **549** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 123,962 | 14,393 | 16,798 | 507 |
-| Yaml | 5,979 | 46 | 1,383 | 6 |
-| JavaScript | 1,204 | 429 | 136 | 19 |
+| TypeScript | 124,213 | 14,401 | 16,840 | 508 |
+| Yaml | 5,951 | 52 | 1,373 | 6 |
+| JavaScript | 1,215 | 429 | 136 | 19 |
 | Tsx | 468 | 29 | 39 | 11 |
-| Sh | 299 | 78 | 46 | 5 |
+| Svg | 390 | 18 | 20 | 5 |
 
 ## Source
 
@@ -32,42 +32,42 @@ Total: **132,621** lines of code across **548** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.2.0` (2026-11-24)
-- **Last commit**: 2026-12-01
+- **Latest**: `v2.3.0` (2026-12-02)
+- **Last commit**: 2026-12-03
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 76,290 · **Forks**: 5,239 · **Open issues**: 834 · **Contributors**: 145
+- **Stars**: 76,363 · **Forks**: 5,248 · **Open issues**: 843 · **Contributors**: 145
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 868 · **Open PRs**: 65 · **Closed issues**: 685 · **Open issues**: 149 · **Commits**: 1084
+- **Releases**: 63 · **Merged PRs**: 871 · **Open PRs**: 66 · **Closed issues**: 686 · **Open issues**: 157 · **Commits**: 1087
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 6 | 55 | 13 | 31 | 26 | 55 |
-| last60d | 2026-10-03 | 11 | 119 | 18 | 63 | 44 | 115 |
-| 90d | 2026-09-03 | 16 | 224 | 36 | 133 | 76 | 256 |
-| last180d | 2026-06-05 | 24 | 456 | 53 | 264 | 110 | 482 |
-| 360d | 2025-12-07 | 43 | 705 | 65 | 562 | 145 | 706 |
-| last720d | 2024-12-12 | 62 | 866 | 65 | 682 | 149 | 1084 |
+| 30d | 2026-11-04 | 7 | 58 | 14 | 30 | 32 | 58 |
+| last60d | 2026-10-05 | 12 | 115 | 19 | 63 | 51 | 118 |
+| 90d | 2026-09-05 | 16 | 217 | 35 | 131 | 84 | 259 |
+| last180d | 2026-06-07 | 25 | 459 | 54 | 264 | 118 | 485 |
+| 360d | 2025-12-09 | 44 | 708 | 66 | 561 | 153 | 709 |
+| last720d | 2024-12-14 | 63 | 869 | 66 | 683 | 157 | 1087 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [openspec-darwin-arm64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.2.0/openspec-darwin-arm64.tar.gz) | 30.1 MiB | `native/darwin/arm64` |
-| [openspec-darwin-x64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.2.0/openspec-darwin-x64.tar.gz) | 32.3 MiB | `native/darwin/x64` |
-| [openspec-linux-arm64-musl.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.2.0/openspec-linux-arm64-musl.tar.gz) | 37.0 MiB | `native/linux/arm64/musl` |
-| [openspec-linux-arm64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.2.0/openspec-linux-arm64.tar.gz) | 40.5 MiB | `native/linux/arm64` |
-| [openspec-linux-x64-musl.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.2.0/openspec-linux-x64-musl.tar.gz) | 37.4 MiB | `native/unknown` |
-| [openspec-linux-x64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.2.0/openspec-linux-x64.tar.gz) | 40.7 MiB | `native/unknown` |
-| [openspec-windows-arm64.zip](https://github.com/Fission-AI/OpenSpec/releases/download/v2.2.0/openspec-windows-arm64.zip) | 38.7 MiB | `native/win/arm64` |
-| [openspec-windows-x64.zip](https://github.com/Fission-AI/OpenSpec/releases/download/v2.2.0/openspec-windows-x64.zip) | 43.2 MiB | `native/win/x64` |
-| [SHA256SUMS](https://github.com/Fission-AI/OpenSpec/releases/download/v2.2.0/SHA256SUMS) | 754 B | `other` |
+| [openspec-darwin-arm64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.3.0/openspec-darwin-arm64.tar.gz) | 30.1 MiB | `native/darwin/arm64` |
+| [openspec-darwin-x64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.3.0/openspec-darwin-x64.tar.gz) | 32.3 MiB | `native/darwin/x64` |
+| [openspec-linux-arm64-musl.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.3.0/openspec-linux-arm64-musl.tar.gz) | 37.0 MiB | `native/linux/arm64/musl` |
+| [openspec-linux-arm64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.3.0/openspec-linux-arm64.tar.gz) | 40.5 MiB | `native/linux/arm64` |
+| [openspec-linux-x64-musl.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.3.0/openspec-linux-x64-musl.tar.gz) | 37.4 MiB | `native/unknown` |
+| [openspec-linux-x64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.3.0/openspec-linux-x64.tar.gz) | 40.7 MiB | `native/unknown` |
+| [openspec-windows-arm64.zip](https://github.com/Fission-AI/OpenSpec/releases/download/v2.3.0/openspec-windows-arm64.zip) | 38.7 MiB | `native/win/arm64` |
+| [openspec-windows-x64.zip](https://github.com/Fission-AI/OpenSpec/releases/download/v2.3.0/openspec-windows-x64.zip) | 43.2 MiB | `native/win/x64` |
+| [SHA256SUMS](https://github.com/Fission-AI/OpenSpec/releases/download/v2.3.0/SHA256SUMS) | 754 B | `other` |
 
 ## Improve this data
 
@@ -78,4 +78,4 @@ Install metadata for OpenSpec lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:28:17Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:02:15Z._
