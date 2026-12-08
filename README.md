@@ -38,22 +38,22 @@ Total: **132,978** lines of code across **549** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 76,494 · **Forks**: 5,254 · **Open issues**: 846 · **Contributors**: 145
+- **Stars**: 76,666 · **Forks**: 5,260 · **Open issues**: 850 · **Contributors**: 145
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 871 · **Open PRs**: 68 · **Closed issues**: 686 · **Open issues**: 160 · **Commits**: 1087
+- **Releases**: 63 · **Merged PRs**: 871 · **Open PRs**: 75 · **Closed issues**: 686 · **Open issues**: 164 · **Commits**: 1087
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 7 | 52 | 15 | 29 | 31 | 58 |
-| last60d | 2026-10-07 | 11 | 112 | 21 | 58 | 51 | 118 |
-| 90d | 2026-09-07 | 16 | 206 | 36 | 125 | 86 | 259 |
-| last180d | 2026-06-09 | 25 | 457 | 56 | 260 | 121 | 485 |
-| 360d | 2025-12-11 | 44 | 708 | 68 | 560 | 156 | 709 |
-| last720d | 2024-12-16 | 63 | 869 | 68 | 683 | 160 | 1087 |
+| 30d | 2026-11-08 | 6 | 52 | 22 | 28 | 33 | 41 |
+| last60d | 2026-10-09 | 11 | 108 | 28 | 58 | 55 | 118 |
+| 90d | 2026-09-09 | 16 | 205 | 42 | 124 | 89 | 244 |
+| last180d | 2026-06-11 | 25 | 454 | 63 | 258 | 125 | 485 |
+| 360d | 2025-12-13 | 44 | 707 | 75 | 557 | 160 | 707 |
+| last720d | 2024-12-18 | 63 | 869 | 75 | 683 | 164 | 1087 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for OpenSpec lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:25:22Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:34:37Z._
