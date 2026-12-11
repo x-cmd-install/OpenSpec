@@ -14,11 +14,11 @@ x install OpenSpec
 
 ## Code insight
 
-Total: **133,308** lines of code across **551** files in the top 5 languages.
+Total: **135,230** lines of code across **555** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 124,543 | 14,435 | 16,893 | 510 |
+| TypeScript | 126,465 | 14,621 | 17,139 | 514 |
 | Yaml | 5,951 | 52 | 1,373 | 6 |
 | JavaScript | 1,215 | 429 | 136 | 19 |
 | Tsx | 468 | 29 | 39 | 11 |
@@ -33,27 +33,27 @@ Total: **133,308** lines of code across **551** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.3.0` (2026-12-02)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-11
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 76,846 · **Forks**: 5,275 · **Open issues**: 859 · **Contributors**: 145
+- **Stars**: 76,916 · **Forks**: 5,278 · **Open issues**: 861 · **Contributors**: 145
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 873 · **Open PRs**: 71 · **Closed issues**: 688 · **Open issues**: 171 · **Commits**: 1089
+- **Releases**: 63 · **Merged PRs**: 874 · **Open PRs**: 74 · **Closed issues**: 689 · **Open issues**: 172 · **Commits**: 1090
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 5 | 45 | 20 | 25 | 40 | 43 |
-| last60d | 2026-10-11 | 11 | 110 | 26 | 58 | 61 | 120 |
-| 90d | 2026-09-11 | 15 | 198 | 34 | 118 | 93 | 246 |
-| last180d | 2026-06-13 | 25 | 455 | 58 | 257 | 132 | 487 |
-| 360d | 2025-12-15 | 44 | 709 | 71 | 557 | 167 | 709 |
-| last720d | 2024-12-20 | 63 | 871 | 71 | 685 | 171 | 1089 |
+| 30d | 2026-11-11 | 5 | 44 | 23 | 23 | 41 | 44 |
+| last60d | 2026-10-12 | 11 | 107 | 29 | 58 | 62 | 121 |
+| 90d | 2026-09-12 | 15 | 184 | 37 | 103 | 94 | 247 |
+| last180d | 2026-06-14 | 25 | 455 | 61 | 258 | 133 | 488 |
+| 360d | 2025-12-16 | 44 | 710 | 74 | 556 | 168 | 710 |
+| last720d | 2024-12-21 | 63 | 872 | 74 | 686 | 172 | 1090 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for OpenSpec lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:05:29Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:57:45Z._
