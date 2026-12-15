@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 31610940,
       "digest": "sha256:ffece205ac9ae9b7acdfc395b55801a6565257cfb789f28457f20169feb7948d",
-      "download_count": 625,
+      "download_count": 1156,
       "created_at": "2026-12-12T21:12:39Z",
       "updated_at": "2026-12-12T21:12:41Z",
       "browser_download_url": "https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-darwin-arm64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 33887552,
       "digest": "sha256:55bd2b121d05d0702cd9d29d5b0c46ba4ff4103931ecc95ee3528480dac781f4",
-      "download_count": 316,
+      "download_count": 565,
       "created_at": "2026-12-12T21:12:39Z",
       "updated_at": "2026-12-12T21:12:41Z",
       "browser_download_url": "https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-darwin-x64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 38867009,
       "digest": "sha256:71586c24b89b6502bab4e10f7c52f10eb445ffcd2032229d0cdc4209b0cba7c7",
-      "download_count": 13,
+      "download_count": 60,
       "created_at": "2026-12-12T21:12:39Z",
       "updated_at": "2026-12-12T21:12:41Z",
       "browser_download_url": "https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-linux-arm64-musl.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 42458345,
       "digest": "sha256:a1a46c75e9eb611b405b4479a0dad0ec2d44cf0d25cbc8a490b0e98d9155f52e",
-      "download_count": 324,
+      "download_count": 588,
       "created_at": "2026-12-12T21:12:39Z",
       "updated_at": "2026-12-12T21:12:41Z",
       "browser_download_url": "https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-linux-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 39256141,
       "digest": "sha256:e1202c549949d99e26cdfd9034b778e12963ae32126cab0fc0b186a5f13d4d2e",
-      "download_count": 18,
+      "download_count": 114,
       "created_at": "2026-12-12T21:12:39Z",
       "updated_at": "2026-12-12T21:12:41Z",
       "browser_download_url": "https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-linux-x64-musl.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 42667513,
       "digest": "sha256:2eda46e7945b2cd046012e51077884f9f70d769ffc11caba5b29b408c2e2a1c0",
-      "download_count": 879,
+      "download_count": 1657,
       "created_at": "2026-12-12T21:12:41Z",
       "updated_at": "2026-12-12T21:12:43Z",
       "browser_download_url": "https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-linux-x64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 40599420,
       "digest": "sha256:b651b3c1cf9109fe1edca8565728a18cc3a41968cbd0828f2941dc991d1d9cd4",
-      "download_count": 25,
+      "download_count": 44,
       "created_at": "2026-12-12T21:12:42Z",
       "updated_at": "2026-12-12T21:12:43Z",
       "browser_download_url": "https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-windows-arm64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 45292198,
       "digest": "sha256:57861d332a7450ec2321e54520563939765b81aed66b7c34067335d3dd23d0d7",
-      "download_count": 747,
+      "download_count": 1381,
       "created_at": "2026-12-12T21:12:42Z",
       "updated_at": "2026-12-12T21:12:44Z",
       "browser_download_url": "https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-windows-x64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 754,
       "digest": "sha256:ad4e72bf6ca7331baacffbec625947e9a7e70b6be02c91b434f7567fb14c723b",
-      "download_count": 1683,
+      "download_count": 3181,
       "created_at": "2026-12-12T21:12:44Z",
       "updated_at": "2026-12-12T21:12:45Z",
       "browser_download_url": "https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/SHA256SUMS"
