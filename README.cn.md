@@ -14,11 +14,11 @@ x install OpenSpec
 
 ## 代码洞察
 
-合计: **133,991** 行代码（覆盖前 5 种语言、共 **570** 个文件）。
+合计: **133,810** 行代码（覆盖前 5 种语言、共 **570** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 125,157 | 14,333 | 16,815 | 525 |
+| TypeScript | 124,976 | 14,339 | 16,819 | 525 |
 | Yaml | 5,843 | 52 | 1,332 | 6 |
 | JavaScript | 1,392 | 467 | 158 | 23 |
 | Tsx | 468 | 29 | 39 | 11 |
@@ -32,42 +32,42 @@ x install OpenSpec
 
 ## 发布
 
-- **最新版本**: `v2.4.1` (2026-12-12)
-- **最近提交**: 2026-12-19
+- **最新版本**: `v2.4.2` (2026-12-21)
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 77,492 · **Fork**: 5,308 · **开放 issue**: 891 · **贡献者**: 147
+- **Star**: 77,569 · **Fork**: 5,316 · **开放 issue**: 891 · **贡献者**: 147
 
 ## 累计统计
 
-- **发布数**: 65 · **已合并 PR**: 891 · **开放 PR**: 87 · **已关闭 issue**: 702 · **开放 issue**: 189 · **提交数**: 1107
+- **发布数**: 66 · **已合并 PR**: 893 · **开放 PR**: 88 · **已关闭 issue**: 703 · **开放 issue**: 188 · **提交数**: 1109
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 42 | 33 | 23 | 51 | 39 |
-| last60d | 2026-10-22 | 11 | 93 | 41 | 56 | 78 | 98 |
-| 90d | 2026-09-22 | 16 | 173 | 47 | 98 | 101 | 193 |
-| last180d | 2026-06-24 | 27 | 462 | 71 | 254 | 149 | 497 |
-| 360d | 2025-12-26 | 43 | 702 | 87 | 559 | 184 | 700 |
-| last720d | 2024-12-31 | 65 | 889 | 87 | 699 | 189 | 1107 |
+| 30d | 2026-11-22 | 5 | 44 | 34 | 24 | 49 | 41 |
+| last60d | 2026-10-23 | 12 | 95 | 42 | 57 | 77 | 100 |
+| 90d | 2026-09-23 | 17 | 172 | 47 | 95 | 100 | 195 |
+| last180d | 2026-06-25 | 28 | 463 | 72 | 250 | 148 | 499 |
+| 360d | 2025-12-27 | 44 | 704 | 88 | 560 | 183 | 702 |
+| last720d | 2025-01-01 | 66 | 891 | 88 | 700 | 188 | 1109 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [openspec-darwin-arm64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-darwin-arm64.tar.gz) | 30.1 MiB | `native/darwin/arm64` |
-| [openspec-darwin-x64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-darwin-x64.tar.gz) | 32.3 MiB | `native/darwin/x64` |
-| [openspec-linux-arm64-musl.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-linux-arm64-musl.tar.gz) | 37.1 MiB | `native/linux/arm64/musl` |
-| [openspec-linux-arm64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-linux-arm64.tar.gz) | 40.5 MiB | `native/linux/arm64` |
-| [openspec-linux-x64-musl.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-linux-x64-musl.tar.gz) | 37.4 MiB | `native/unknown` |
-| [openspec-linux-x64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-linux-x64.tar.gz) | 40.7 MiB | `native/unknown` |
-| [openspec-windows-arm64.zip](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-windows-arm64.zip) | 38.7 MiB | `native/win/arm64` |
-| [openspec-windows-x64.zip](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/openspec-windows-x64.zip) | 43.2 MiB | `native/win/x64` |
-| [SHA256SUMS](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.1/SHA256SUMS) | 754 B | `other` |
+| [openspec-darwin-arm64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.2/openspec-darwin-arm64.tar.gz) | 30.2 MiB | `native/darwin/arm64` |
+| [openspec-darwin-x64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.2/openspec-darwin-x64.tar.gz) | 32.3 MiB | `native/darwin/x64` |
+| [openspec-linux-arm64-musl.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.2/openspec-linux-arm64-musl.tar.gz) | 37.1 MiB | `native/linux/arm64/musl` |
+| [openspec-linux-arm64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.2/openspec-linux-arm64.tar.gz) | 40.5 MiB | `native/linux/arm64` |
+| [openspec-linux-x64-musl.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.2/openspec-linux-x64-musl.tar.gz) | 37.5 MiB | `native/unknown` |
+| [openspec-linux-x64.tar.gz](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.2/openspec-linux-x64.tar.gz) | 40.7 MiB | `native/unknown` |
+| [openspec-windows-arm64.zip](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.2/openspec-windows-arm64.zip) | 38.7 MiB | `native/win/arm64` |
+| [openspec-windows-x64.zip](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.2/openspec-windows-x64.zip) | 43.2 MiB | `native/win/x64` |
+| [SHA256SUMS](https://github.com/Fission-AI/OpenSpec/releases/download/v2.4.2/SHA256SUMS) | 754 B | `other` |
 
 ## 改进这些数据
 
@@ -78,4 +78,4 @@ OpenSpec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:27:49Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:47:37Z._
