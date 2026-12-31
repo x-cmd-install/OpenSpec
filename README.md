@@ -33,27 +33,27 @@ Total: **134,092** lines of code across **573** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.5.0` (2026-12-29)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 78,086 · **Forks**: 5,325 · **Open issues**: 900 · **Contributors**: 150
+- **Stars**: 78,121 · **Forks**: 5,330 · **Open issues**: 902 · **Contributors**: 150
 
 ## Totals (cumulative)
 
-- **Releases**: 67 · **Merged PRs**: 914 · **Open PRs**: 92 · **Closed issues**: 715 · **Open issues**: 185 · **Commits**: 1130
+- **Releases**: 67 · **Merged PRs**: 915 · **Open PRs**: 94 · **Closed issues**: 716 · **Open issues**: 186 · **Commits**: 1131
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 5 | 46 | 33 | 28 | 43 | 43 |
-| last60d | 2026-10-31 | 11 | 104 | 43 | 63 | 65 | 102 |
-| 90d | 2026-10-01 | 16 | 171 | 47 | 99 | 85 | 169 |
-| last180d | 2026-07-03 | 28 | 471 | 75 | 256 | 144 | 517 |
-| 360d | 2026-01-04 | 45 | 720 | 92 | 560 | 180 | 710 |
-| last720d | 2025-01-09 | 67 | 914 | 92 | 715 | 185 | 1130 |
+| 30d | 2026-12-01 | 5 | 45 | 35 | 28 | 45 | 44 |
+| last60d | 2026-11-01 | 11 | 105 | 45 | 63 | 66 | 103 |
+| 90d | 2026-10-02 | 16 | 169 | 49 | 98 | 83 | 170 |
+| last180d | 2026-07-04 | 28 | 471 | 77 | 253 | 145 | 518 |
+| 360d | 2026-01-05 | 45 | 721 | 94 | 561 | 181 | 711 |
+| last720d | 2025-01-10 | 67 | 915 | 94 | 716 | 186 | 1131 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for OpenSpec lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:11:50Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:08:26Z._
